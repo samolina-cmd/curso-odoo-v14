@@ -12,7 +12,7 @@
         <field name="view_mode">tree,form</field>
     </record>
 
-    <menuitem id="menu_principal" name="Peliculas"/>
+    <menuitem id="menu_principal" name="Peliculas" web_icon="peliculas,static/description/icon.png"/>
     <menuitem id="menu_horizontal" name="Mis Modelos" parent="menu_principal"/>
     <menuitem id="menu_vertical_presupuesto" name="Presupuesto" parent="menu_horizontal" action="action_open_presupuesto"/>
     <menuitem id="menu_vertical_recurso_cinematografico" name="Recurso Cinematografico" parent="menu_horizontal" action="action_open_recurso_cinematografico"/>
